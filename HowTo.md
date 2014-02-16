@@ -2,7 +2,6 @@
 
     Transform t = new Transform( new DiscreteFourierTransform( ) );
 
-
     // arrTime = { r1, c1, r2, c2, ... }
     double[ ] arrTime = { 1., 1., 1., 1., 1., 1., 1., 1. };
 
@@ -14,7 +13,6 @@
 ### Example for *1-D, 2-D FWT*:
 
     Transform t = new Transform( new FastWaveletTransform( new Haar02( ) ) );
-
 
     double[ ] arrTime = { 1., 1., 1., 1., 1., 1., 1., 1. };
 
@@ -38,7 +36,6 @@
 ### Example for *1-D, 2-D WPT*:
 
     Transform t = new Transform( new WaveletPacketTransform( new Haar02( ) ) );
-
 
     double[ ] arrTime = { 1., 1., 1., 1., 1., 1., 1., 1. };
 
