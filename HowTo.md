@@ -1,4 +1,4 @@
-Example for *1-D DFT*:
+### Example for *1-D DFT*:
 
     Transform t = new Transform( new DiscreteFourierTransform( ) );
 
@@ -11,7 +11,7 @@ Example for *1-D DFT*:
     double[ ] arrReco = t.reverse( arrFreq ); // 1-D DFT reverse
 
 
-Example for *1-D, 2-D FWT*:
+### Example for *1-D, 2-D FWT*:
 
     Transform t = new Transform( new FastWaveletTransform( new Haar02( ) ) );
 
@@ -35,7 +35,7 @@ Example for *1-D, 2-D FWT*:
     // example in 3-D in common to 2-D using a N^3 double[ ][ ][ ] space.
 
 
-Example for *1-D, 2-D WPT*:
+### Example for *1-D, 2-D WPT*:
 
     Transform t = new Transform( new WaveletPacketTransform( new Haar02( ) ) );
 
@@ -59,7 +59,7 @@ Example for *1-D, 2-D WPT*:
     // example in 3-D in common to 2-D using a N^3 double[ ][ ][ ] space.
 
 
-Example for *1-D FWT* of *several steps*:
+### Example for *1-D FWT* of *several steps*:
 
 (pay attention going up 2 levels is not the same as going down 2 levels from the reached level; method is missing at moment)
 
@@ -78,7 +78,7 @@ Example for *1-D FWT* of *several steps*:
     double[ ] arrReco = t.reverse( arrHilb ); // 1-D FWT Haar reverse from level 2
 
 
-Example for *1-D FWT* of *arbitrary length*:
+### Example for *1-D FWT* of *arbitrary length*:
 
     // Fast Wavelet Transform of arbitrary length
 
@@ -97,7 +97,7 @@ Example for *1-D FWT* of *arbitrary length*:
     double[ ] arrReco = t.reverse( arrHilb ); // 1-D AED FWT Haar reverse
 
 
-Example for *1-D WPT (WPD)* of *arbitrary length*:
+### Example for *1-D WPT (WPD)* of *arbitrary length*:
 
     // Wavelet Packet Transform of arbitrary length
 
