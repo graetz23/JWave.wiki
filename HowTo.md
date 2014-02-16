@@ -2,14 +2,14 @@
 
     Transform t = new Transform( new DiscreteFourierTransform( ) );
 
-    // arrTime = { r1, c1, r2, c2, ... }
+    // arrTime = { r1, c1, r2, c2, ... }`
     double[ ] arrTime = { 1., 1., 1., 1., 1., 1., 1., 1. };
 
     double[ ] arrFreq = t.forward( arrTime ); // 1-D DFT forward
 
     double[ ] arrReco = t.reverse( arrFreq ); // 1-D DFT reverse
 
-
+ 
 ### Example for *1-D, 2-D FWT*:
 
     Transform t = new Transform( new FastWaveletTransform( new Haar02( ) ) );
