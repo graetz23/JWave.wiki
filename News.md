@@ -1,3 +1,9 @@
+* *17.08.2014:* Added the method *decompose* which splits a 1-D signal into a 2-D space; second dimension represents the original and each level of each FWT transform step (have a look at the examples below).
+
+* *18.04.2014:* As reported since 2010, please do not use the iteration methods, those are still broken.
+
+* *27.02.2014:* Extended methods for splitting 1-D time domain into 2-D Hilbert spaces.
+
 
 * **16.02.2014:** Added and tested the non orthognal filters and added more orthogonal filters.
 
