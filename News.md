@@ -2,7 +2,9 @@
 
 * *07.03.2015:* Cleaned the SVN repository at googlecode.com
 
-* *01.01.2915:* Project moved to https://github.com/cscheiblich/JWave
+* *01.01.2015:* Release of version 2.0 under the MIT License
+
+* *31.12.2014:* Project moved to https://github.com/cscheiblich/JWave
 
 * *17.08.2014:* Added the method *decompose* which splits a 1-D signal into a 2-D space; second dimension represents the original and each level of each FWT transform step (have a look at the examples below).
 
