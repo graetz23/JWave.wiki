@@ -108,3 +108,4 @@
     double[ ] arrHilb = t.forward( arrTime ); // 1-D AED WPT Haar forward
 
     double[ ] arrReco = t.reverse( arrHilb ); // 1-D AED WPT Haar reverse
+
