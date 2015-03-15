@@ -56,7 +56,7 @@ A over 25 year old brilliant, hand writen paper describes this mathematically: [
 
 However, the left 15 high pass coefficients (details) are all zero. This is due to the input array was constant -- it is just keeping no differencies and makes it a brillant example. Therefore, the rather simple example reveals already the power of wavelet applications: A loss less data compression of 93.75 % (15/16 * 100 %)!
 
-The resut is looking the same for each used wavelet, while each orthogonal or bi-orthogonal wavelet has the ability to filter constant parts; e.g. Haar wavelet. (1.,1.) low pass and (1.,-1.) high pass.
+The resut is looking the same for each used wavelet, while each orthogonal or bi-orthogonal wavelet has the ability to filter constant parts; e.g. Haar wavelet. (1.,1.) low pass and (1.,-1.) high pass can only filter constant parts, due to one vanishing moment.
 
 By using a Duabechies 20 wavelet on real (time, audio, image, streaming, .. whatever) signals, the possiblity of reaching such high compression rates arises by the invested computation power; the wavelet has 40 coefficients that have to be calculated in each step, instead of 2 as by the Haar. Mathematically, the Daubechies can filter  or compress loss less input signals up to functional order of 10, due to having 10 "vanising moments" (look in literature). 
 
