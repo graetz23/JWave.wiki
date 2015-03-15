@@ -68,5 +68,15 @@ The result is a matrix of dimension 5 x 16, keeping the follwoing results:
 
 `hilb3: [ 2.282, 2.282,    0.,    0.,    0.,    0.,    0.,    0., 0., 0., 0., 0., 0., 0., 0., 0. ]`
 
-`hilb4: [    4.     0.,    0.,    0.,    0.,    0.,    0.,    0., 0., 0., 0., 0., 0., 0., 0., 0. ]`
+`hilb4: [    4.     0.,    0.,    0.,    0.,    0.,    0.,    0., 0., 0., 0., 0., 0., 0., 0., 0. ]`,
 
+where one can take each step by reading out the correlating dimension of the matrix; e.g:
+`double[ ] arrHilb2 = matDecomposeHilb[ 2 ][ p ];`,
+
+where p should be iterated by a for loop. 
+
+By the recompose method one can reconstruct the time signal from the matrix space:
+
+`double[ ] arrReco = transform.recompose( matDecompseHilb );`
+
+This replace a often requested iteration of stepping transform, that supports the filter coefficients of a certain level or a certain hierarchical step; the decompose just suppports all steps!
