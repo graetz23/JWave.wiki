@@ -1,5 +1,9 @@
 # Explanatory application example
 
+This should close all open question on how the code is used, what happens -- somehow -- mathematically, and why should I use wavelets!?
+
+### Rather Simple 1-D Example
+
 A simple array of length 2^p | p € N; N = 16 is created:
 
 `double[ ] arrTime = { 1., 1., 1., 1., 1., 1., 1., 1., 1., 1., 1., 1., 1., 1., 1., 1. };`
