@@ -32,7 +32,7 @@ The input was transformed in four hierarchical steps:
 
 `first 16/2=8 (8 low pass & 8 high pass) then 8/2=4 then 4/2=2 then 2/1=1`
 
-By each hierachical step only the half of each array, the low pass (energy) coefficients, is given to the next steps:
+By each hierachical step only the half of each array, the low pass (energy) coefficients, is given to each next step:
 
 `time:  [ s0,       s1,   s2,   s3,  s4,  s5,  s6,  s7, s8, s9, s10, s11, s12, s13, s14, s15 ]`
 
