@@ -60,7 +60,7 @@ However, the left 15 high pass coefficients (details) are all zero. This is due 
 
 The resut is looking the same for each used wavelet, while each orthogonal or bi-orthogonal wavelet has the ability to filter constant parts; e.g. Haar wavelet. (1.,1.) low pass and (1.,-1.) high pass can only filter constant parts, due to one vanishing moment.
 
-By using a Duabechies 20 wavelet on real (time, audio, image, streaming, .. whatever) signals, the possiblity of reaching such high compression rates arises by the invested computation power; the wavelet has 40 coefficients that have to be calculated in each step, instead of 2 as by the Haar. Mathematically, wavelets can filter, or compress loss less, input signals up to a functional order matching their "vanising moments" (look in literature); in JWave it goes like: e. g. Symlet7 => 7th order filtering.
+By using a Daubechies 20 wavelet on real (time, audio, image, streaming, .. whatever) signals, the possiblity of reaching such high compression rates arises by the invested computation power; the wavelet has 40 coefficients that have to be calculated in each step, instead of 2 as by the Haar. Mathematically, wavelets can filter, or compress loss less, input signals up to a functional order matching their "vanising moments" (look in literature); in JWave it goes like: e. g. Symlet7 => 7th order filtering.
 
 Due to orthogonality (so for orthonormality) of the implemented wavelets, the reverse transform allows for a located reconstruction of the low and high pass coefficients supported in Hilbert space; in each hierarchical forward step the different mother wavelet lengths (16, 8, 4, and 2) supports a localiztion.
 
