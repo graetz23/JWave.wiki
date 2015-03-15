@@ -44,7 +44,7 @@ By each hierachical step only the half of each array, the low pass (energy) coef
 
 `hilb4: [ llll0, hhhh0, hhh0, hhh1, hh0, hh1, hh2, hh3, h0, h1,  h2,  h3,  h4,  h5,  h6,  h7 ]`
 
-The result in Hilbert space of step 4 (hierarchy 4) is only one single low pass coefficient! The cofficient is representign the whole "energy" of the input signal (try recalculating it mathematically):
+The result in Hilbert space of step 4 (hierarchy 4) is only one single low pass coefficient! The cofficient is representing the whole "energy" of the input signal (try recalculating it mathematically):
 
 `arrHilb[ ] = { 4., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.};`
 
