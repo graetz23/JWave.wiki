@@ -10,7 +10,7 @@ However, a fast wavelet transform using a 20 coefficient Daubechies wavelet is c
 
 `Transform transform = TransformBuilder.create( "Fast Wavelet Transform", "Daubechies 20" );`
 
-The selected wavelet depends on the requested application. For example, the simple Haar wavelet has two coefficients (1.,1.) as a low pass and the matching (constructed) Haar scaling function as a high pass looks like (1.,-1.). This allows for filtering constant input signals in a loss less way. By higher order wavelets there is the possibility to filter higher order input signals loss less; related to the characteristic and the "vanishing moments" of the wavelet.
+The selected wavelet depends on the requested application. For example, the simple Haar wavelet has two coefficients (1.,1.) as a low pass and the matching (constructed) Haar scaling function as a high pass looks like (1.,-1.). This allows for filtering constant input signals in a loss less way. By higher order wavelets there is the possibility to filter higher order input signals loss less; related to the characteristic and the "vanishing moments" of the selected wavelet.
 
 Anyway, the forward transform is applied:
 
