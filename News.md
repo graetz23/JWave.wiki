@@ -1,4 +1,6 @@
-* *14.03.2015:* google anounced to give up googlecode.com; going to redirect to https://github.com/cscheiblich/JWave
+* *15.03.2015* added an explanatory [application](https://github.com/cscheiblich/JWave/wiki/application) example to the wiki.
+
+* *14.03.2015:* google anounced to give up googlecode.com; going to redirect to https://github.com/cscheiblich/JWave .
 
 * *07.03.2015:* Cleaned the SVN repository at googlecode.com
 
