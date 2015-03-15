@@ -1,6 +1,6 @@
 # Explanatory application example
 
-This should close all open question on how the code is used, what happens -- somehow -- mathematically, and why should I use wavelets!?
+This should close all open questions on how the code of [JWave](https://github.com/cscheiblich/JWave) is used, what happens -- somehow -- mathematically, and why should I use wavelets!?
 
 ### Rather Simple 1-D Example
 
