@@ -8,11 +8,15 @@ A simple array of length 2^p | p € N; N = 16 is created:
 
 `double[ ] arrTime = { 1., 1., 1., 1., 1., 1., 1., 1., 1., 1., 1., 1., 1., 1., 1., 1. };`
 
-If your input signal is not of length 2^p (2, 4, 8, 16, .. ) resample it, spit it in matching block, or use the supported ancient egyptian decompostion to use the implemented wavelet transform algorithms.
+If your input signal is not of length 2^p (2, 4, 8, 16, .. ) resample it, split it in matching arrays (blocks) of length .., 64, 128, 256, 512, .. , or use the supported [Ancient Egyptian Decompostion](https://github.com/cscheiblich/JWave/wiki/HowTo) to use the implemented wavelet transform algorithms of JWave.
  
-However, a fast wavelet transform using a 20 coefficient Daubechies wavelet is constructed:
+However, a fast wavelet transform using a 20 coefficient Daubechies wavelet is constructed by:
 
-`Transform transform = TransformBuilder.create( "Fast Wavelet Transform", "Daubechies 20" );`
+`Transform transform = TransformBuilder.create( "Fast Wavelet Transform", "Daubechies 20" );`,
+
+or alternatively by:
+
+`Transform transform = new Transform( new FastWaveleTransform( new Daubechies20( ) ) );`!
 
 The selected wavelet depends on the requested application. For example, the simple Haar wavelet has two coefficients (1.,1.) as a low pass and the matching (constructed) Haar scaling function as a high pass looks like (1.,-1.). This allows for filtering constant input signals in a loss less way. By higher order wavelets there is the possibility to filter higher order input signals loss less; related to the characteristic and the "vanishing moments" of the selected wavelet.
 
