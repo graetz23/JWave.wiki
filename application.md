@@ -42,11 +42,11 @@ By each hierachical step only the half of each array, the low pass (energy) coef
 
 `hilb4: [ llll0, hhhh0, hhh0, hhh1, hh0, hh1, hh2, hh3, h0, h1,  h2,  h3,  h4,  h5,  h6,  h7 ]`
 
-The result in Hilbert space of step 4 (hiearchy 4) is only one single low pass coefficient! The cofficient is representign the whole "energy" of the input signal (try recalculating it mathematically):
+The result in Hilbert space of step 4 (hierarchy 4) is only one single low pass coefficient! The cofficient is representign the whole "energy" of the input signal (try recalculating it mathematically):
 
 `arrHilb[ ] = { 4., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.};`
 
-This is due to reducing the reult of each step by multiplier of 1.4142, which is the root square of 2. (1./sqrt(2.)), for supporting orthonormality instead ot orthogonality. Otherwise the result would look like:
+This is due to reducing the result of each step by a multiplier of 1.4142, which is the root square of 2. (1./sqrt(2.)), for supporting orthonormality instead ot orthogonality; an orthogonal wavelet, gets orthonormal, look at [Haar Orthogonal](https://github.com/cscheiblich/JWave/blob/master/src/math/jwave/transforms/wavelets/haar/Haar1Orthogonal.java) supporting some ASCII art. Otherwise the result would look like:
 
 `arrHilb[ ] = { 16., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.};`,
 
