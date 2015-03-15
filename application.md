@@ -46,7 +46,7 @@ The result in Hilbert space of step 4 (hierarchy 4) is only one single low pass 
 
 `arrHilb[ ] = { 4., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.};`
 
-This is due to reducing the result of each step by a multiplier of 1.4142, which is the root square of 2. (1./sqrt(2.)), for supporting orthonormality instead ot orthogonality; an orthogonal wavelet, gets orthonormal, look at [Haar Orthogonal](https://github.com/cscheiblich/JWave/blob/master/src/math/jwave/transforms/wavelets/haar/Haar1Orthogonal.java) supporting some ASCII art. Otherwise the result would look like:
+This is due to reducing the result of each step by a multiplier of 1.4142, which is the root square of 2. (1./sqrt(2.)), for supporting orthonormality instead ot orthogonality; look at [Haar Orthogonal](https://github.com/cscheiblich/JWave/blob/master/src/math/jwave/transforms/wavelets/haar/Haar1Orthogonal.java) supporting some ASCII art. Otherwise the result would look like:
 
 `arrHilb[ ] = { 16., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.};`,
 
