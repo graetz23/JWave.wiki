@@ -2,6 +2,8 @@
 
 This should close all open questions on how the code of [JWave](https://github.com/cscheiblich/JWave) is used, what happens -- somehow -- mathematically, and why should I use wavelets!?
 
+Anyway, the following lines are held quick n dirty in using and understanding JWave; keep in mind that there are [much better places ](http://en.wikipedia.org/wiki/Wavelet) for a broader way of understanding wavelets.
+
 ### Rather Simple 1-D Example
 
 A simple array of length 2^p | p € N; N = 16 is created:
