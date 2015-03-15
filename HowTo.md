@@ -55,26 +55,6 @@
 
     // example in 3-D in common to 2-D using a N^3 double[ ][ ][ ] space.
 
-
-### Example for *1-D FWT* of *several steps*:
-
-(pay attention going up 2 levels is not the same as going down 2 levels from the reached level; method is missing at moment)
-
-    // Fast Wavelet Transform of less steps than possible
-
-    Transform t = new Transform( 
-                    new FastWaveletTransform( 
-                     new Haar02( ) ), 2 );
-
-    double[ ] arrTime = { 1., 1., 1., 1., 1., 1., 1., 1. }; // length = 8 -> 3 steps
-
-    double[ ] arrHilb = t.forward( arrTime ); // 1-D FWT Haar forward 2 steps
-
-    // arrHilb = {  2., 0., 0., 0., 2., 0., 0., 0. }; // level 2 instead 3
-
-    double[ ] arrReco = t.reverse( arrHilb ); // 1-D FWT Haar reverse from level 2
-
-
 ### Example for *1-D FWT* of *arbitrary length*:
 
     // Fast Wavelet Transform of arbitrary length
