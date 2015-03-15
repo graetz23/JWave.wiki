@@ -50,7 +50,9 @@ This is due to reducing the result of each step by a multiplier of 1.4142, which
 
 `arrHilb[ ] = { 16., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0., 0.};`,
 
-which is then exactly the sum of all coefficients the input array and not the energy!
+which is then exactly the sum of all coefficients of the input array and not the energy!
+
+A over 25 year old brilliant, hand writen paper describes this mathematically: [Ephraim Feig, IBM Research, Algebraic Structure of the Discrete Cosine Transform](https://web.njit.edu/~akansu/NJITSYMP1990/FeigNJIT1STWAVELETSSYMPAPRIL301990.pdf) on the first symposium for wavelets.
 
 However, the left 15 high pass coefficients (details) are all zero. This is due to the input array was constant -- it is just keeping no differencies and makes it a brillant example. Therefore, the rather simple example reveals already the power of wavelet applications: A loss less data compression of 93.75 % (15/16 * 100 %)!
 
