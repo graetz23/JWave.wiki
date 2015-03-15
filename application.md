@@ -6,7 +6,7 @@ A simple array of length 2^p | p € N; N = 16 is created:
 
 If your input signal is not of length 2^p (2, 4, 8, 16, .. ) resample it, spit it in matching block, or use the supported ancient egyptian decompostion to use the implemented wavelet transform algorithms.
  
-However, a fast wavelet transform using a 20 coefficient Duabechies wavelet is constructed:
+However, a fast wavelet transform using a 20 coefficient Daubechies wavelet is constructed:
 
 `Transform transform = TransformBuilder.create( "Fast Wavelet Transform", "Daubechies 20" );`
 
