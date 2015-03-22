@@ -1,3 +1,5 @@
+* *15.03.2015* added stepping forward and reverse methods; see the [commit](https://github.com/cscheiblich/JWave/commit/6070fc265bf55fb8e54ebc14cc2c5f9e1f04409e).
+
 * *15.03.2015* added an explanatory [application](https://github.com/cscheiblich/JWave/wiki/application) example to the wiki.
 
 * *14.03.2015:* google anounced to give up googlecode.com; going to redirect to https://github.com/cscheiblich/JWave .
