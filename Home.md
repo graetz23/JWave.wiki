@@ -3,11 +3,7 @@ Java implementation of a discrete fourier transform (DFT) algorithm, a fast wave
 
 ### Getting started with JWave
 
-First of all have a look at the [HowTo](https://github.com/cscheiblich/JWave/wiki/HowTo) page. If there are still doubts, read the explanatory example on how to use JWave and what happens -- somehow -- mathematically at the [application](https://github.com/cscheiblich/JWave/wiki/application) page before mailing me: How JWave is used, or why the result is looking like it does, and especially where the hell you can find an iteration method that is still not implemented!? Thanks. :-)
-
-### New page
-
-The [News](https://github.com/cscheiblich/JWave/wiki/News) provide informational project background.
+First of all have a look at the [HowTo](https://github.com/cscheiblich/JWave/wiki/HowTo) page: How JWave is used, or why the result is looking like it does, and especially where the hell you can find an iterative method!? Thanks. :-)
 
 ### Contact
 
